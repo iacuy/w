@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: mi-bot-whatsapp
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npm start"
